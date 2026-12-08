@@ -1,0 +1,6 @@
+{
+  "name": "Soccer Tactical Bet Slip Generator",
+  "description": "Intelligent soccer match analyzer and betting slip builder powered by tactical ratings, player capabilities, daily fixtures across global leagues and cups, and custom AI prediction algorithms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
